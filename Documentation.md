@@ -20,6 +20,25 @@ Description: An array of Landscape Control Point Wrapper objects representing th
 ### Segments
 Description: An array of Spline Segment Wrapper objects representing the segments that make up the spline.
 
+# Landscape Segment Wrapper
+### Function: Get Connections
+
+Description:
+Returns the connections to this segment.
+
+Returns:
+BlueprintableSplineSegmentConnection - The first connection.
+BlueprintableSplineSegmentConnection - The second connection.
+
+# Blueprintable Spline Segment Connection
+### Control Point
+Description: The control point associated with this connection.
+
+### Tangent Len
+Description: The tangent length of the connection
+
+### Socket Name
+Description: Socket on the control point that we are connected to
 
 # Landscape Control Point Wrapper
 ### Function: GetRelativeLocation
